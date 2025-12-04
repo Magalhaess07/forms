@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Convite de Formatura - Mariana</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- AUDIO DE FUNDO -->
+<audio id="bgm" autoplay loop>
+  <source src="Congratulations - Post Malone (youtube).mp3" type="audio/mpeg">
+</audio>
+
+<!-- HOME -->
+<header id="home" class="section hero">
+  <h1 class="hero-title">Mariana</h1>
+  <p class="hero-sub">Bem-vindo ao meu convite digital de formatura.</p>
+  <p class="hero-sub">Entre e descubra um pouco da minha jornada até aqui.</p>
+  <button id="enterBtn" class="btn gold">Entrar no Convite</button>
+
+  <audio id="popSound">
+    <source src="assets/pop.mp3" type="audio/mpeg">
+  </audio>
+</header>
+
+<!-- MENU FIXO -->
+<nav class="page-nav">
+  <a href="#timeline">Linha do Tempo</a>
+  <a href="#colacao">Colação</a>
+  <a href="#gala">Noite de Gala</a>
+  <a href="#momentos">Momentos</a>
+  <a href="#galeria">Galeria</a>
+  <a href="#confirmar">Confirmar</a>
+</nav>
+
+<!-- LINHA DO TEMPO -->
+<section id="timeline" class="section hidden">
+  <h2 class="section-title">📌 Minha Linha do Tempo</h2>
+
+  <div class="timeline">
+
+    <div class="item">
+      <img src="Image 1.jpeg" class="tl-img">
+      <h3>O Começo</h3>
+      <p>Onde tudo começou. Os primeiros passos da minha jornada.</p>
+    </div>
+
+    <div class="item">
+      <img src="ima2.jpeg" class="tl-img">
+      <h3>A Caminhada</h3>
+      <p>Descobertas, crescimento e memórias inesquecíveis.</p>
+    </div>
+
+    <div class="item">
+      <img src="ima3.jpeg" class="tl-img">
+      <h3>O Último Ano</h3>
+      <p>O ano mais intenso e emocionante da minha vida.</p>
+    </div>
+
+    <div class="item">
+      <img src="ima4.jpeg" class="tl-img">
+      <h3>Formatura</h3>
+      <p>Um ciclo que se encerra e um novo começa.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- COLAÇÃO -->
+<section id="colacao" class="section hidden">
+  <h2 class="section-title">🎓 Colação de Grau</h2>
+  <p class="center"><strong>12 de dezembro de 2025 — 19h30</strong></p>
+  <p class="center">Uma noite de reconhecimento e emoção com professores, amigos e familiares.</p>
+  <p class="center"><strong>Local:</strong> Casa da Cultura</p>
+</section>
+
+<!-- NOITE DE GALA -->
+<section id="gala" class="section hidden">
+  <h2 class="section-title">✨ Noite de Gala</h2>
+  <p class="center frase">"Uma noite para brilhar, celebrar e guardar para sempre."</p>
+
+  <div id="contador" class="contador"></div>
+<!-- PALETA DE CORES -->
+  <h3 class="sub">Paleta de Cores para os Convidados</h3>
+  <div class="paleta">
+    <div class="circle gold"></div>
+    <div class="circle black"></div>
+    <div class="circle champagne"></div>
+  </div>
+  <img src="paleta.png" class="paleta-img" alt="Paleta de cores do baile">
+
+  <!-- LOCAL COM MAPS -->
+  <h3 class="sub">Local do Evento</h3>
+  <p class="center info">📍 Olaria Eventos • Tapira, Paraná</p>
+  <iframe class="maps" 
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1828.119!2d-52.854!3d-23.319!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94f26a35!2sOlaria%20Eventos!5e0!3m2!1spt-BR!2sbr!4v000000" 
+    allowfullscreen="" loading="lazy"></iframe>
+
+  <!-- DICAS PARA O BAILE -->
+  <h3 class="sub">Dicas para Aproveitar a Noite</h3>
+  <ul class="dicas">
+    <li>✨ Tire muitas fotos — são memórias únicas.</li>
+    <li>💃 Dance, aproveite e curta cada segundo.</li>
+    <li>🫶 Fique perto das pessoas importantes para você.</li>
+    <li>📸 Registre momentos espontâneos.</li>
+  </ul>
+</section>
+
+<!-- MOMENTOS ESPECIAIS -->
+<section id="momentos" class="section hidden">
+  <h2 class="section-title">🌟 Momentos Especiais</h2>
+
+  <div class="moments-grid">
+    <img src="sla1.jpeg">
+    <img src="uem2.jpeg">
+    <img src="sla.jpeg">
+  </div>
+</section>
+
+<!-- GALERIA EM CARROSSEL -->
+<section id="galeria" class="section hidden">
+  <h2 class="section-title">📸 Galeria</h2>
+
+  <div class="carousel">
+    <div class="carousel-track">
+      <img src="uem3.jpeg">
+      <img src="am.jpeg">
+      <img src="ms.jpeg">
+      <img src="sla2.jpeg"> 
+      <img src="sla4.jpeg">
+      <img src="sla5.jpeg">
+      <img src="sla6.jpeg">
+      <img src="sla7.jpeg">
+      <img src="sla8.jpeg">
+      <img src="m1.jpeg">
+      <img src="m2.jpeg">
+      <img src="m3.jpeg">
+      <img src="m4.jpeg">
+      <img src="m5.jpeg">
+      <img src="mr.jpeg">
+      <img src="m8.jpeg">
+      <img src="m9.jpeg">
+    </div>
+  </div>
+
+  <div class="car-btns">
+    <button id="prevBtn">‹</button>
+    <button id="nextBtn">›</button>
+  </div>
+</section>
+
+<!-- CONFIRMAÇÃO -->
+<section id="confirmar" class="section hidden">
+  <h2 class="section-title">📩 Confirmar Presença</h2>
+
+  <a class="btn gold"
+     href="https://wa.me/5544991483825?text=Ol%C3%A1!%20Quero%20confirmar%20minha%20presen%C3%A7a%20na%20formatura%20da%20Mariana!"
+     target="_blank">Confirmar Presença</a>
+
+  <p class="small center">Custa R$ 50,00 — sua presença é muito importante! 💛</p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
